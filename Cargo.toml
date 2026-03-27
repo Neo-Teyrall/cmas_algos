@@ -1,0 +1,15 @@
+[package]
+name = "cmas_algos"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+crossbeam = "0.8.4"
+indicatif = "0.18.3"
+
+cmas_topology = { path = "../cmas_topology/" }
+cmas_utils = { path = "../cmas_utils/" }
+cmas_minimizers = { path = "../cmas_minimizers/" }
+cmas_metrics = { path = "../cmas_metrics/" }
+cmas_energy = { path = "../cmas_energy/" }
